@@ -2,6 +2,10 @@
 
 Prompt engineering for Cursor across the full software development lifecycle: discovery, planning, implementation, debugging, testing, review, documentation, and team rules that reduce hallucinations during real repo work.
 
+[![Track](https://img.shields.io/badge/Track-Developer%20Workflows-0A7EA4)](#)
+[![Level](https://img.shields.io/badge/Level-Intermediate-C96E12)](#)
+[![Focus](https://img.shields.io/badge/Focus-Repo%20Based%20Prompting-8A5CF6)](#)
+
 ## Overview
 
 Cursor is most effective when prompts are shaped around repository evidence, tool use, and explicit stop conditions. This repository turns that into a workflow system instead of a collection of ad hoc chat prompts.
@@ -23,6 +27,33 @@ Cursor is most effective when prompts are shaped around repository evidence, too
                - verify before closing
                - separate facts from assumptions
 ```
+
+## What You Will Learn
+
+By the end of this repository, you should be able to:
+
+- use Cursor more like an engineering workflow partner and less like a generic chatbot
+- design prompts that force repository evidence before recommendations
+- handle planning, implementation, debugging, testing, and review with clearer stop conditions
+- reduce hallucinations during real codebase work by improving context quality and verification discipline
+
+## Prerequisites
+
+This repository works best if you already:
+
+- use Cursor or a similar coding assistant in real projects
+- understand the basics of debugging, testing, and code review
+- want a workflow system rather than isolated prompt snippets
+
+Recommended background:
+
+- [prompt-engineering-foundations](https://github.com/dhirajkrsingh/prompt-engineering-foundations)
+
+## Recommended Companion Repository
+
+Pair this repository with:
+
+- [llm-evals-and-anti-hallucination](https://github.com/dhirajkrsingh/llm-evals-and-anti-hallucination) to measure whether your prompting changes are actually improving outcomes
 
 ## Workflow Modules
 
